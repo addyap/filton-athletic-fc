@@ -22,6 +22,42 @@ export type LeagueRound = {
 
 export const leagueResults2026_27: LeagueRound[] = [
   {
+    label: 'Saturday 28 November',
+    iso: '2026-11-28',
+    matches: [
+      {
+        home: 'Filton Athletic',
+        away: 'Quedgeley Wanderers',
+        homeScore: 0,
+        awayScore: 0,
+      },
+      {
+        home: 'AFC Mangotsfield Rocks',
+        away: 'University of Bristol',
+        homeScore: 4,
+        awayScore: 1,
+        homeScorers: "O Carr 3, B O'Brien",
+        awayScorers: 'A Chhokar',
+      },
+      {
+        home: 'Bishops Cleeve Development',
+        away: 'Broadwell Amateurs',
+        homeScore: 3,
+        awayScore: 3,
+        homeScorers: 'G Cuzner 2, I Parry',
+        awayScorers: 'J Creed, L Brain, J Locke',
+      },
+      {
+        home: 'Frampton United',
+        away: 'Longlevens Reserves',
+        homeScore: 1,
+        awayScore: 2,
+        homeScorers: 'M Marquez',
+        awayScorers: 'J Cornell, T Boakes',
+      },
+    ],
+  },
+  {
     label: 'Saturday 21 November',
     iso: '2026-11-21',
     matches: [
