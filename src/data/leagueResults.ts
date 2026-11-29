@@ -95,7 +95,7 @@ export const leagueResults2026_27: LeagueRound[] = [
         away: 'Frampton United',
         homeScore: 6,
         awayScore: 1,
-        homeScorers: 'T Merrett 3, F Venables 2, F Fraser',
+        homeScorers: 'T Merrett 3, F Venables 2, F Frazer',
       },
     ],
   },
