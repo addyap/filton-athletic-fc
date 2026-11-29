@@ -57,7 +57,7 @@ export const news: NewsItem[] = [
     date: '2026-11-28',
     teams: ['first-team', 'reserves', 'as'],
     excerpt:
-      'A clean sheet for the First Team at Elm Park, holding third-placed Quedgeley Wanderers to a 0-0 draw to stay 8th in Division 1. The A’s were beaten 5-1 away at second-placed Stoke Gifford SGS United A. The Reserves’ result away at Mendip Broadwalk is still to come through on Full-Time. #FATS #UTF',
+      'A clean sheet for the First Team at Elm Park, holding third-placed Quedgeley Wanderers to a 0-0 draw to stay 8th in Division 1. The A’s were beaten 5-1 away at second-placed Stoke Gifford SGS United A. The Reserves’ trip to Mendip Broadwalk was postponed. #FATS #UTF',
     link: { href: '/#club-calendar', label: 'See the latest results and tables' },
   },
   {

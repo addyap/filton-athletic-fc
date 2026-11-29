@@ -325,7 +325,7 @@ export const reserveFixtures: ReserveFixture[] = [
   { date: '07/11/26', time: '14:00', competition: 'PREM', opponent: 'Warmley Rangers First', venue: 'A', ground: 'Warmley Rangers FC, Oldland Common, BS30 9TL', matchdayImage: weekendFixtures2026_11_07, result: 'L 2-0' },
   { date: '14/11/26', time: '14:00', competition: 'PREM', opponent: 'Shaftesbury Crusade First', venue: 'H', ground: 'Elm Park, BS34 7PS', matchdayImage: weekendFixtures2026_11_14, result: 'L 1-3', scorers: 'W Abdullah' },
   { date: '21/11/26', time: '14:00', competition: 'PREM', opponent: 'Jamaica Bell', venue: 'H', ground: 'Elm Park, BS34 7PS', matchdayImage: weekendFixtures2026_11_21, result: 'L 0-3' },
-  { date: '28/11/26', time: '14:00', competition: 'PREM', opponent: 'Mendip Broadwalk Res', venue: 'A', ground: 'Filwood Park Playing Fields, BS4 1UA', matchdayImage: weekendFixtures2026_11_28 },
+  { date: '28/11/26', time: '14:00', competition: 'PREM', opponent: 'Mendip Broadwalk Res', venue: 'A', ground: 'Filwood Park Playing Fields, BS4 1UA', matchdayImage: weekendFixtures2026_11_28, result: 'P-P' },
   { date: '05/12/26', time: '14:00', competition: 'PREM', opponent: 'Old Cothamians First', venue: 'H', ground: 'Elm Park, BS34 7PS' },
   { date: '05/12/26', time: '14:00', competition: 'ABC', opponent: 'Warmley Rangers First', venue: 'H', ground: 'Elm Park, BS34 7PS' },
   { date: '12/12/26', time: '14:00', competition: 'PREM', opponent: 'Wessex Wanderers First', venue: 'H', ground: 'Elm Park, BS34 7PS' },
