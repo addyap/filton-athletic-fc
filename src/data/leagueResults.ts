@@ -22,6 +22,20 @@ export type LeagueRound = {
 
 export const leagueResults2026_27: LeagueRound[] = [
   {
+    label: 'Saturday 5 December',
+    iso: '2026-12-05',
+    matches: [
+      {
+        home: 'Broadwell Amateurs',
+        away: 'Filton Athletic',
+        homeScore: 3,
+        awayScore: 2,
+        homeScorers: 'J Belfitt, L Brain, D Brain',
+        awayScorers: 'T Fry, T Merrett',
+      },
+    ],
+  },
+  {
     label: 'Saturday 28 November',
     iso: '2026-11-28',
     matches: [

@@ -163,7 +163,7 @@ export const firstTeamFixtures: Fixture[] = [
   { date: '14/11/26', time: '14:00', competition: 'FR', opponent: 'Warmley Rangers', venue: 'A', ground: 'Warmley Rangers FC, Oldland Common, BS30 9TL', matchdayImage: weekendFixtures2026_11_14, result: 'W 1-5', scorers: 'T Merrett 3, T Fry, D Quick' },
   { date: '21/11/26', time: '14:00', competition: 'GCL', opponent: 'Chalford', venue: 'A', ground: 'Chalford Sports & Social, GL6 8LZ', matchdayImage: weekendFixtures2026_11_21, result: 'L 3-1', scorers: 'C Hillyer', attendance: 94, officials: 'Edward Roberts' },
   { date: '28/11/26', time: '14:00', competition: 'GCL', opponent: 'Quedgeley Wanderers', venue: 'H', matchdayImage: weekendFixtures2026_11_28, result: 'D 0-0', officials: 'Mark Loughlin' },
-  { date: '05/12/26', time: '14:00', competition: 'GCL', opponent: 'Broadwell Amateurs', venue: 'A', ground: 'Broadwell, Coleford, GL16 7BE', matchdayImage: weekendFixtures2026_12_05 },
+  { date: '05/12/26', time: '14:00', competition: 'GCL', opponent: 'Broadwell Amateurs', venue: 'A', ground: 'Broadwell, Coleford, GL16 7BE', matchdayImage: weekendFixtures2026_12_05, result: 'L 3-2', scorers: 'T Fry, T Merrett', attendance: 65 },
   { date: '12/12/26', time: '14:00', competition: 'GCL', opponent: 'University of Bristol', venue: 'A' },
   { date: '19/12/26', time: '14:00', competition: 'GCL', opponent: 'AFC Mangotsfield Rocks', venue: 'H' },
   { date: '26/12/26', time: '14:00', competition: 'GCL', opponent: 'Bishops Cleeve Development', venue: 'H' },
@@ -579,24 +579,24 @@ export const bristolSuburbanFullTime = {
 }
 
 /** The fixtures date the current league tables were last refreshed for. Update with the tables. */
-export const tablesUpdatedAfter = '2026-11-28'
+export const tablesUpdatedAfter = '2026-12-05'
 
 export type TableRow = { pos: number; team: string; p: number; w: number; d: number; l: number; f: number; a: number; gd: number; pts: number }
 
 /**
  * 2026/27 league table — Marcliff Gloucestershire County Football League,
  * Division 1. Updated from FA Full-Time; the live/full version (with all results
- * and scorers) is linked from the table section. Snapshot after the 28 November 2026 fixtures.
+ * and scorers) is linked from the table section. Snapshot after the 5 December 2026 fixtures.
  */
 export const leagueTable: TableRow[] = [
   { pos: 1, team: 'Longlevens Reserves', p: 14, w: 8, d: 2, l: 4, f: 36, a: 23, gd: 13, pts: 26 },
   { pos: 2, team: 'University of Bristol', p: 12, w: 8, d: 1, l: 3, f: 27, a: 21, gd: 6, pts: 25 },
-  { pos: 3, team: 'Quedgeley Wanderers', p: 11, w: 6, d: 4, l: 1, f: 29, a: 8, gd: 21, pts: 22 },
-  { pos: 4, team: 'Broadwell Amateurs', p: 10, w: 6, d: 3, l: 1, f: 29, a: 14, gd: 15, pts: 21 },
+  { pos: 3, team: 'Broadwell Amateurs', p: 11, w: 7, d: 3, l: 1, f: 32, a: 16, gd: 16, pts: 24 },
+  { pos: 4, team: 'Quedgeley Wanderers', p: 11, w: 6, d: 4, l: 1, f: 29, a: 8, gd: 21, pts: 22 },
   { pos: 5, team: 'Bishops Cleeve Development', p: 12, w: 6, d: 3, l: 3, f: 28, a: 19, gd: 9, pts: 21 },
   { pos: 6, team: 'Tewkesbury Town', p: 8, w: 6, d: 1, l: 1, f: 19, a: 7, gd: 12, pts: 19 },
   { pos: 7, team: 'Henbury & Rockleaze', p: 11, w: 6, d: 1, l: 4, f: 20, a: 18, gd: 2, pts: 19 },
-  { pos: 8, team: 'Filton Athletic', p: 12, w: 3, d: 6, l: 3, f: 22, a: 19, gd: 3, pts: 15 },
+  { pos: 8, team: 'Filton Athletic', p: 13, w: 3, d: 6, l: 4, f: 24, a: 22, gd: 2, pts: 15 },
   { pos: 9, team: 'Ruardean Hill Rangers', p: 9, w: 4, d: 1, l: 4, f: 14, a: 21, gd: -7, pts: 13 },
   { pos: 10, team: 'AFC Mangotsfield Rocks', p: 13, w: 3, d: 3, l: 7, f: 22, a: 29, gd: -7, pts: 12 },
   { pos: 11, team: 'Stoke Gifford SGS United', p: 13, w: 3, d: 3, l: 7, f: 22, a: 31, gd: -9, pts: 12 },

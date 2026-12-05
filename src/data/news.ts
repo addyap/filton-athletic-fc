@@ -52,6 +52,15 @@ export type NewsItem = {
  */
 export const news: NewsItem[] = [
   {
+    slug: 'matchday-roundup-5-december',
+    title: 'Saturday round-up: Fry and Merrett on target but First Team edged 3-2 at Broadwell',
+    date: '2026-12-05',
+    teams: ['first-team', 'reserves'],
+    excerpt:
+      'The First Team went down 3-2 away at Broadwell Amateurs in front of 65 in the Forest of Dean, with T Fry and T Merrett on the scoresheet. We stay 8th in Division 1. The Reserves’ cup tie at home to Warmley Rangers was postponed. #FATS #UTF',
+    link: { href: '/#club-calendar', label: 'See the latest results and tables' },
+  },
+  {
     slug: 'matchday-roundup-28-november',
     title: 'Saturday round-up: First Team shut out high-flying Quedgeley in Elm Park stalemate',
     date: '2026-11-28',
