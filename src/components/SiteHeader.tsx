@@ -4,6 +4,7 @@ import crest from '../assets/img/filton-athletic-crest-transparent.webp'
 import { bristolSuburbanFullTime } from '../data/club'
 import SponsorTicker from './SponsorTicker'
 import { Poppy, useRemembranceActive } from './remembrance'
+import { FairyLights, SantaHat, useChristmasActive } from './christmas'
 
 type NavLink = { href: string; label: string; external?: boolean }
 
@@ -69,6 +70,7 @@ function NavigationLink({
 function SiteHeader() {
   const location = useLocation()
   const remembrance = useRemembranceActive()
+  const christmas = useChristmasActive()
   const [menuOpen, setMenuOpen] = useState(false)
   const [hidden, setHidden] = useState(false)
   const [activeId, setActiveId] = useState('')
@@ -156,6 +158,11 @@ function SiteHeader() {
 
   return (
     <header className={`sticky top-0 z-50 text-white print:hidden ${transformClasses}`}>
+      {christmas && !menuOpen && (
+        <FairyLights
+          className={`absolute inset-x-0 top-full -mt-1 transition-opacity duration-300 ${hidden ? 'opacity-0' : ''}`}
+        />
+      )}
       {/* Sponsor ticker — on the home page it sits under the hero instead */}
       {location.pathname !== '/' && <SponsorTicker />}
       <div className="border-b border-white/10 bg-[#0b2d52]">
@@ -163,6 +170,9 @@ function SiteHeader() {
           <Link to="/" onClick={closeMenu} className="flex items-center gap-3 sm:gap-5">
             <span className="relative shrink-0">
               <img src={crest} alt="Filton Athletic FC crest" className="h-16 w-16 object-contain sm:h-24 sm:w-24" />
+              {christmas && (
+                <SantaHat className="absolute -left-1 -top-1.5 w-9 -rotate-[18deg] drop-shadow-[0_1px_3px_rgba(0,0,0,.45)] sm:w-13" />
+              )}
               {remembrance && (
                 <Poppy className="absolute -bottom-0.5 -right-0.5 h-6 w-6 drop-shadow-[0_1px_4px_rgba(0,0,0,.5)] sm:h-9 sm:w-9" />
               )}

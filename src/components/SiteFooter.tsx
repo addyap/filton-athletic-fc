@@ -4,6 +4,7 @@ import elmParkPitch from '../assets/img/elm-park-pitch.jpg'
 import BackToTop from './BackToTop'
 import SectionHeading from './SectionHeading'
 import { Poppy, useRemembranceActive } from './remembrance'
+import { FairyLights, SantaHat, useChristmasActive } from './christmas'
 
 const mapsQuery = encodeURIComponent(`${groundInfo.name}, ${groundInfo.address}`)
 const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${mapsQuery}`
@@ -14,6 +15,7 @@ const facebookUrl = 'https://www.facebook.com/FiltonAthleticFC'
 
 function SiteFooter({ headingLevel = 'h2' }: { headingLevel?: 'h1' | 'h2' | 'h3' } = {}) {
   const remembrance = useRemembranceActive()
+  const christmas = useChristmasActive()
   return (
     <>
       <footer id="contact" className="border-t border-slate-200 bg-slate-50">
@@ -28,6 +30,17 @@ function SiteFooter({ headingLevel = 'h2' }: { headingLevel?: 'h1' | 'h2' | 'h3'
               <p className="mx-auto mt-3 max-w-md text-sm italic leading-relaxed text-slate-300">
                 Filton Athletic FC pays tribute to all who served and gave their lives. They shall grow not old, as we
                 that are left grow old.
+              </p>
+            </div>
+          )}
+          {christmas && (
+            <div className="relative mx-auto mb-14 max-w-2xl overflow-hidden rounded-2xl bg-[#8f1020] px-6 pb-8 pt-12 text-center text-white shadow-sm">
+              <FairyLights className="absolute inset-x-0 top-0" />
+              <SantaHat className="mx-auto w-16" />
+              <p className="mt-3 text-2xl font-bold sm:text-3xl">Merry Christmas from Filton Athletic</p>
+              <p className="mx-auto mt-3 max-w-md leading-relaxed text-white/90">
+                Thank you to every player, volunteer, sponsor and supporter. Have a great Christmas and a happy New
+                Year. #FATS #UTF
               </p>
             </div>
           )}

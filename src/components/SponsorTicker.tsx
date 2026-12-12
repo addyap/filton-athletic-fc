@@ -1,4 +1,5 @@
 import { sponsors } from '../data/club'
+import { useChristmasActive } from './christmas'
 
 const MAIN_SPONSORS = ['BBS Plumbing & Heating Supplies', 'First Auto Care Techs']
 
@@ -9,6 +10,7 @@ const MAIN_SPONSORS = ['BBS Plumbing & Heating Supplies', 'First Auto Care Techs
  */
 function SponsorTicker({ variant = 'dark' }: { variant?: 'dark' | 'light' }) {
   const light = variant === 'light'
+  const christmas = useChristmasActive()
   const ordered = [
     ...sponsors.filter((s) => MAIN_SPONSORS.includes(s.name)),
     ...sponsors.filter((s) => !MAIN_SPONSORS.includes(s.name)),
@@ -46,8 +48,8 @@ function SponsorTicker({ variant = 'dark' }: { variant?: 'dark' | 'light' }) {
             const isMain = MAIN_SPONSORS.includes(s.name)
             return (
               <span key={i} className="flex items-center">
-                <span className="mx-3 text-[9px] text-[#c9a84c] sm:mx-5 sm:text-xs" aria-hidden="true">
-                  ◆
+                <span className={`mx-3 sm:mx-5 ${christmas ? 'text-base text-[#cfe3f7] sm:text-xl' : 'text-[9px] text-[#c9a84c] sm:text-xs'}`} aria-hidden="true">
+                  {christmas ? '❄\uFE0E' : '◆'}
                 </span>
                 <a
                   href={s.website ?? '/#sponsors'}

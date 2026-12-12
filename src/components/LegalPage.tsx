@@ -44,7 +44,7 @@ function LegalPage({
       <SiteHeader />
       <main id="main" tabIndex={-1}>
       <section className="mx-auto max-w-3xl px-6 py-14">
-        <SectionHeading icon={icon} title={title} as="h1" />
+        <SectionHeading festive={false} icon={icon} title={title} as="h1" />
         <p className="mt-4 text-sm text-slate-500">Last updated: {lastUpdated}</p>
 
         {draft && (

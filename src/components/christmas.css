@@ -1,0 +1,153 @@
+/* Christmas treatment — styles for ./christmas.tsx and the festive hero. */
+
+/* Fairy lights: one wire, two glow layers fading in turn. Backgrounds repeat, so
+   a string of any width costs three elements. */
+.xm-lights,
+.xm-lights span {
+  background: url('../assets/img/christmas/lights-wire.svg') repeat-x 50% 0;
+}
+.xm-lights {
+  height: 36px;
+  pointer-events: none;
+}
+.xm-lights span {
+  position: absolute;
+  inset: 0;
+  animation: xm-twinkle 3.2s ease-in-out infinite alternate;
+}
+.xm-lights span:nth-child(1) {
+  background-image: url('../assets/img/christmas/lights-glow-a.svg');
+}
+.xm-lights span:nth-child(2) {
+  background-image: url('../assets/img/christmas/lights-glow-b.svg');
+  animation-delay: -3.2s;
+}
+@keyframes xm-twinkle {
+  from {
+    opacity: 0.15;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Section icon chips become baubles. */
+.xm-bauble {
+  position: relative;
+  color: #fff;
+  box-shadow: inset -5px -7px 12px rgb(0 0 0 / 0.28);
+}
+.xm-bauble::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  width: 14px;
+  height: 8px;
+  transform: translateX(-50%);
+  border-radius: 3px 3px 1px 1px;
+  background: linear-gradient(90deg, #b98a2c, #f7dd94 45%, #b98a2c);
+}
+.xm-bauble::after {
+  content: '';
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  transform: translateX(-50%);
+  border: 2px solid #c79a3c;
+  border-radius: 50%;
+}
+.xm-bauble-red {
+  background: radial-gradient(circle at 32% 26%, #f0808a 0%, #c4182d 38%, #8f1020 100%);
+}
+.xm-bauble-green {
+  background: radial-gradient(circle at 32% 26%, #7cc596 0%, #1f7a43 38%, #0f4f2a 100%);
+}
+.xm-bauble-navy {
+  background: radial-gradient(circle at 32% 26%, #7fa6d6 0%, #1c4f8a 38%, #0b2d52 100%);
+}
+
+/* Hero */
+.xm-pines {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0.8vw; /* the snow line is drawn in proportion to the width, so root the trees in it */
+  z-index: 2;
+  height: 120px;
+  pointer-events: none;
+  background: url('../assets/img/christmas/pines.svg') repeat-x 50% 100%;
+}
+/* On phones, fly above the league-details panel. */
+@media (max-width: 640px) {
+  .fah-craft.xm-craft {
+    bottom: 19%;
+  }
+}
+.xm-nose {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: xm-nose 1.4s ease-in-out infinite alternate;
+}
+@keyframes xm-nose {
+  from {
+    opacity: 0.45;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+.xm-drop {
+  position: absolute;
+  z-index: 3;
+  opacity: 0;
+  pointer-events: none;
+  animation: xm-drop 16s linear infinite;
+}
+.xm-drop svg {
+  display: block;
+  width: 100%;
+  transform-origin: 50% 0;
+  animation: xm-sway 2.6s ease-in-out infinite alternate;
+}
+@keyframes xm-drop {
+  0% {
+    opacity: 0;
+    transform: translateY(0) scale(0.5);
+  }
+  12% {
+    opacity: 1;
+    transform: translateY(40px) scale(1);
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(340px);
+  }
+}
+@keyframes xm-sway {
+  from {
+    transform: rotate(-7deg);
+  }
+  to {
+    transform: rotate(7deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xm-lights span,
+  .xm-nose,
+  .xm-drop,
+  .xm-drop svg {
+    animation: none;
+  }
+  .xm-drop {
+    opacity: 1;
+    transform: translateY(90px);
+  }
+}

@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import LatestNewsBanner from './LatestNewsBanner'
+import { ParachutePresent, useChristmasActive } from './christmas'
 import crestTrimmed from '../assets/img/filton-athletic-crest-trimmed.webp'
 
 /**
@@ -16,10 +17,12 @@ import crestTrimmed from '../assets/img/filton-athletic-crest-trimmed.webp'
  * scroll takeoff are JS enhancements only, all guarded by reduced-motion.
  */
 function Hero() {
+  const christmas = useChristmasActive()
   const stageRef = useRef<HTMLElement>(null)
   const canvasRef = useRef<HTMLCanvasElement>(null)
 
   // Ambient starfield — a slow, faint drift so the sky isn't dead at rest.
+  // At Christmas, snow falls in front of it.
   useEffect(() => {
     const canvas = canvasRef.current
     if (!canvas) return
@@ -28,6 +31,8 @@ function Hero() {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
     let stars: { x: number; y: number; r: number; a: number; tw: number; p: number }[] = []
+    let flakes: { x: number; y: number; r: number; a: number; v: number; p: number }[] = []
+    let last = 0
     let w = 0
     let h = 0
     let raf = 0
@@ -48,6 +53,17 @@ function Hero() {
         tw: Math.random() * 0.02 + 0.004,
         p: Math.random() * Math.PI * 2,
       }))
+      flakes = Array.from({ length: christmas ? Math.min(170, Math.round((w * h) / 4500)) : 0 }, () => {
+        const r = Math.random() * 2.2 + 0.8
+        return {
+          x: Math.random() * w,
+          y: Math.random() * h,
+          r,
+          a: Math.random() * 0.45 + 0.35,
+          v: r * 14 + 8, // bigger flakes are nearer, so they fall faster (px per second)
+          p: Math.random() * Math.PI * 2,
+        }
+      })
     }
 
     const draw = (t: number) => {
@@ -62,6 +78,21 @@ function Hero() {
         ctx.fill()
         s.x += 0.01 + s.r * 0.006
         if (s.x > w + 2) s.x = -2
+      }
+      // Cap the step so flakes don't jump after the tab has been in the background.
+      const dt = Math.min(0.05, (t - last) / 1000)
+      last = t
+      ctx.fillStyle = '#ffffff'
+      for (const f of flakes) {
+        f.y += f.v * dt
+        if (f.y > h + 4) {
+          f.y = -4
+          f.x = Math.random() * w
+        }
+        ctx.globalAlpha = f.a
+        ctx.beginPath()
+        ctx.arc(f.x + Math.sin(t * 0.0006 + f.p) * 14, f.y, f.r, 0, Math.PI * 2)
+        ctx.fill()
       }
       ctx.globalAlpha = 1
     }
@@ -83,7 +114,7 @@ function Hero() {
       window.removeEventListener('resize', resize)
       cancelAnimationFrame(raf)
     }
-  }, [])
+  }, [christmas])
 
   // Pointer parallax (aircraft banks toward the cursor) + first-scroll takeoff.
   useEffect(() => {
@@ -307,6 +338,18 @@ function Hero() {
         <line x1="500" y1="120" x2="500" y2="296" stroke="rgba(159,182,214,0.15)" />
       </svg>
 
+      {christmas && (
+        <>
+          <div className="xm-pines" aria-hidden="true" />
+          <div className="xm-drop left-[82%] top-[34%] hidden w-11 sm:block">
+            <ParachutePresent canopy="#c8162c" box="#1f7a43" ribbon="#f6c453" />
+          </div>
+          <div className="xm-drop left-[91%] top-[22%] hidden w-9 sm:block" style={{ animationDelay: '-7s' }}>
+            <ParachutePresent canopy="#1f7a43" box="#c8162c" ribbon="#ffffff" />
+          </div>
+        </>
+      )}
+
       {/* Vapour trail + aircraft */}
       <div className="fah-flight" data-flight data-depth="26">
         <svg className="fah-trail" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -323,7 +366,7 @@ function Hero() {
         </svg>
 
         <div
-          className="fah-craft"
+          className={`fah-craft ${christmas ? 'xm-craft' : ''}`}
           data-craft
           data-depth="40"
           tabIndex={0}
@@ -333,6 +376,12 @@ function Hero() {
           <div className="fah-strip" aria-hidden="true">
             <span className="reg">G-BOAC</span> · CONCORDE
             <br />
+            {christmas && (
+              <>
+                INBOUND · <b>NORTH POLE → FILTON</b>
+                <br />
+              </>
+            )}
             FIRST FLIGHT · <b>FILTON · 1969</b>
           </div>
           <svg viewBox="0 0 300 400" aria-hidden="true">
@@ -368,6 +417,14 @@ function Hero() {
               <rect x="172" y="320" width="10" height="24" rx="4" />
               <rect x="194" y="312" width="10" height="26" rx="4" />
             </g>
+            {/* Rudolph's nose */}
+            {christmas && (
+              <>
+                <circle className="xm-nose" cx="150" cy="14" r="30" fill="rgba(255,45,65,.38)" />
+                <circle cx="150" cy="14" r="13" fill="#f0253c" />
+                <circle cx="146" cy="9" r="3.5" fill="#fff" opacity=".8" />
+              </>
+            )}
           </svg>
         </div>
       </div>
@@ -381,7 +438,7 @@ function Hero() {
       >
         <span className="inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.14em] text-[#9fb6d6] sm:text-xs">
           <span className="fah-tick" />
-          Filton Athletic FC — North Bristol, est. 1960s
+          {christmas ? 'Merry Christmas from Filton Athletic' : 'Filton Athletic FC — North Bristol, est. 1960s'}
         </span>
 
         <h1 className="fah-h1 mt-3">
@@ -417,14 +474,20 @@ function Hero() {
 
       {/* Flight-strip: league identity as flight data. On phones it sits in the flow
           under the buttons (absolute positioning there overlapped them). */}
-      <div className="fah-fs pointer-events-none relative z-20 mx-auto mb-12 w-full max-w-6xl px-5 text-left font-mono text-[11px] leading-relaxed tracking-[0.03em] text-[#9fb6d6] sm:absolute sm:bottom-6 sm:right-6 sm:mb-0 sm:w-auto sm:max-w-none sm:px-0 sm:text-right">
+      <div
+        className={`fah-fs pointer-events-none relative z-20 font-mono text-[11px] leading-relaxed tracking-[0.03em] text-[#9fb6d6] sm:absolute sm:bottom-6 sm:right-6 sm:mx-0 sm:mb-0 sm:w-auto sm:max-w-none sm:text-right ${
+          christmas
+            ? 'mx-5 mb-12 w-fit rounded-lg bg-[#04101f]/85 px-3.5 py-2' // a panel, to stay readable over the pines
+            : 'mx-auto mb-12 w-full max-w-6xl px-5 text-left sm:px-0'
+        }`}
+      >
         <span className="font-medium text-white">MARCLIFF GLOS. COUNTY LEAGUE</span>
         <br />
         3 adult teams · youth section · <span className="text-[#f4a94b]">est. 1960s</span>
       </div>
 
-      {/* Scroll cue */}
-      <div className="fah-cue pointer-events-none absolute bottom-5 left-1/2 z-20 hidden -translate-x-1/2 flex-col items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.22em] text-[#9fb6d6] sm:flex">
+      {/* Scroll cue — makes way for the pines at Christmas */}
+      <div className={`fah-cue pointer-events-none absolute bottom-5 left-1/2 z-20 hidden -translate-x-1/2 flex-col items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.22em] text-[#9fb6d6] ${christmas ? '' : 'sm:flex'}`}>
         <span>Wheels up</span>
         <span className="fah-cue-rail" />
       </div>

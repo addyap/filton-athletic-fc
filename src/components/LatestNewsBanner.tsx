@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { latestNews } from '../data/news'
+import { useChristmasActive } from './christmas'
 
 const ROTATE_MS = 6000
 const items = latestNews(4)
@@ -18,6 +19,7 @@ function shortDate(iso: string): string {
  * server-side so it works without JS.
  */
 function LatestNewsBanner() {
+  const christmas = useChristmasActive()
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
   const [reduced, setReduced] = useState(false)
@@ -38,7 +40,11 @@ function LatestNewsBanner() {
 
   return (
     <div
-      className="relative z-10 overflow-hidden bg-gradient-to-r from-[#ff8a3d] via-[#f4a94b] to-[#ffb85c] text-[#0b2d52] shadow-[0_6px_24px_-6px_rgba(255,138,61,0.55)]"
+      className={`relative z-10 overflow-hidden bg-gradient-to-r ${
+        christmas
+          ? 'from-[#7d0d1c] via-[#a81428] to-[#8f1020] pt-4 text-white shadow-[0_6px_24px_-6px_rgba(143,16,32,0.7)]'
+          : 'from-[#ff8a3d] via-[#f4a94b] to-[#ffb85c] text-[#0b2d52] shadow-[0_6px_24px_-6px_rgba(255,138,61,0.55)]'
+      }`}
       role="region"
       aria-label="Latest news"
       onMouseEnter={() => setPaused(true)}
@@ -63,7 +69,7 @@ function LatestNewsBanner() {
             className="group block focus:outline-none"
             style={reduced ? undefined : { animation: 'latest-fade 400ms ease' }}
           >
-            <span className="block text-[11px] font-bold uppercase tracking-wider text-[#0b2d52]/70 sm:text-xs">
+            <span className={`block text-[11px] font-bold uppercase tracking-wider sm:text-xs ${christmas ? 'text-[#ffe1ae]' : 'text-[#0b2d52]/70'}`}>
               {shortDate(item.date)}
             </span>
             <span className="line-clamp-2 text-base font-extrabold leading-snug group-hover:underline group-focus-visible:underline sm:text-xl">
@@ -81,7 +87,7 @@ function LatestNewsBanner() {
                 onClick={() => setIndex(i)}
                 aria-label={`Show headline ${i + 1} of ${items.length}`}
                 aria-current={i === index}
-                className={`h-2 rounded-full transition-all ${i === index ? 'w-6 bg-[#0b2d52]' : 'w-2 bg-[#0b2d52]/35 hover:bg-[#0b2d52]/60'}`}
+                className={`h-2 rounded-full transition-all ${i === index ? 'w-6' : 'w-2 opacity-40 hover:opacity-70'} ${christmas ? 'bg-white' : 'bg-[#0b2d52]'}`}
               />
             ))}
           </div>
@@ -96,10 +102,10 @@ function LatestNewsBanner() {
       </div>
 
       {rotating && (
-        <div className="absolute inset-x-0 bottom-0 h-1 bg-[#0b2d52]/15" aria-hidden="true">
+        <div className={`absolute inset-x-0 bottom-0 h-1 ${christmas ? 'bg-white/15' : 'bg-[#0b2d52]/15'}`} aria-hidden="true">
           <div
             key={`${index}-${paused}`}
-            className="h-full bg-[#0b2d52]/70"
+            className={`h-full ${christmas ? 'bg-[#f6c453]' : 'bg-[#0b2d52]/70'}`}
             style={{
               animation: `latest-progress ${ROTATE_MS}ms linear forwards`,
               animationPlayState: paused ? 'paused' : 'running',

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { useChristmasActive } from './christmas'
 
 /** Simple line-icon set, drawn with currentColor so the chip colour drives them. */
 const icons: Record<string, ReactNode> = {
@@ -76,6 +77,18 @@ export function SectionIcon({ name, className }: { name: string; className?: str
   )
 }
 
+/** Christmas bauble colours, by icon, so neighbouring headings differ. Anything else is red. */
+const baubles: Record<string, string> = {
+  chat: 'xm-bauble-green',
+  clock: 'xm-bauble-green',
+  join: 'xm-bauble-green',
+  standings: 'xm-bauble-green',
+  camera: 'xm-bauble-navy',
+  clipboard: 'xm-bauble-navy',
+  pin: 'xm-bauble-navy',
+  shirt: 'xm-bauble-navy',
+}
+
 /**
  * Section heading with a symbolic icon chip. `tone="dark"` for navy backgrounds.
  * `as` picks the heading level — defaults to h3 for subsections embedded within
@@ -88,15 +101,20 @@ function SectionHeading({
   tone = 'light',
   className,
   as: Tag = 'h3',
+  festive = true,
 }: {
   icon: string
   title: string
   tone?: 'light' | 'dark' | 'sky'
   className?: string
   as?: 'h1' | 'h2' | 'h3'
+  /** Set false to keep the Christmas bauble off a serious page. */
+  festive?: boolean
 }) {
-  const chip =
-    tone === 'dark'
+  const christmas = useChristmasActive() && festive
+  const chip = christmas
+    ? `xm-bauble ${baubles[icon] ?? 'xm-bauble-red'}`
+    : tone === 'dark'
       ? 'bg-white/10 text-[#a9e0b8]'
       : tone === 'sky'
         ? 'bg-[#e3ebf8] text-[#1c3f6e]'
