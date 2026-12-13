@@ -165,7 +165,7 @@ export const firstTeamFixtures: Fixture[] = [
   { date: '21/11/26', time: '14:00', competition: 'GCL', opponent: 'Chalford', venue: 'A', ground: 'Chalford Sports & Social, GL6 8LZ', matchdayImage: weekendFixtures2026_11_21, result: 'L 3-1', scorers: 'C Hillyer', attendance: 94, officials: 'Edward Roberts' },
   { date: '28/11/26', time: '14:00', competition: 'GCL', opponent: 'Quedgeley Wanderers', venue: 'H', matchdayImage: weekendFixtures2026_11_28, result: 'D 0-0', officials: 'Mark Loughlin' },
   { date: '05/12/26', time: '14:00', competition: 'GCL', opponent: 'Broadwell Amateurs', venue: 'A', ground: 'Broadwell, Coleford, GL16 7BE', matchdayImage: weekendFixtures2026_12_05, result: 'L 3-2', scorers: 'T Fry, T Merrett', attendance: 65 },
-  { date: '12/12/26', time: '14:00', competition: 'GCL', opponent: 'Wick', venue: 'A', ground: 'Wick Playing Fields, BS30 5RJ', matchdayImage: weekendFixtures2026_12_12 },
+  { date: '12/12/26', time: '14:00', competition: 'CC', opponent: 'Wick', venue: 'A', ground: 'Wick Playing Fields, BS30 5RJ', matchdayImage: weekendFixtures2026_12_12, officials: 'Bobby Tutton' },
   { date: '19/12/26', time: '14:00', competition: 'GCL', opponent: 'AFC Mangotsfield Rocks', venue: 'H' },
   { date: '26/12/26', time: '14:00', competition: 'GCL', opponent: 'Bishops Cleeve Development', venue: 'H' },
   { date: '02/01/27', time: '14:00', competition: 'GCL', opponent: 'Tewkesbury Town', venue: 'A' },
@@ -329,7 +329,7 @@ export const reserveFixtures: ReserveFixture[] = [
   { date: '21/11/26', time: '14:00', competition: 'PREM', opponent: 'Jamaica Bell', venue: 'H', ground: 'Elm Park, BS34 7PS', matchdayImage: weekendFixtures2026_11_21, result: 'L 0-3' },
   { date: '28/11/26', time: '14:00', competition: 'PREM', opponent: 'Mendip Broadwalk Res', venue: 'A', ground: 'Filwood Park Playing Fields, BS4 1UA', matchdayImage: weekendFixtures2026_11_28, result: 'P-P' },
   { date: '05/12/26', time: '14:00', competition: 'ABC', opponent: 'Warmley Rangers First', venue: 'H', ground: 'Elm Park, BS34 7PS', matchdayImage: weekendFixtures2026_12_05, result: 'P-P' },
-  { date: '12/12/26', time: '14:00', competition: 'PREM', opponent: 'Wessex Wanderers First', venue: 'H', ground: 'Elm Park, BS34 7PS', matchdayImage: weekendFixtures2026_12_12 },
+  { date: '12/12/26', time: '14:00', competition: 'PREM', opponent: 'Wessex Wanderers First', venue: 'H', ground: 'Elm Park, BS34 7PS', matchdayImage: weekendFixtures2026_12_12, result: 'L 0-4' },
   { date: '02/01/27', time: '14:00', competition: 'PREM', opponent: 'Warmley Rangers First', venue: 'H', ground: 'Elm Park, BS34 7PS' },
   { date: '09/01/27', time: '12:45', competition: 'PREM', opponent: 'Cosmos UK Saturday First', venue: 'A', ground: 'Oaklands Park' },
   { date: '16/01/27', time: '14:00', competition: 'PREM', opponent: 'Almondsbury Reserves', venue: 'A', ground: 'Stoke Gifford Stadium' },
@@ -497,9 +497,9 @@ export const aTeamFixtures: ReserveFixture[] = [
   { date: '31/10/26', time: '14:00', competition: 'BSD4', opponent: 'St Vallier First', venue: 'A', ground: 'Lockleaze Sports Club, BS7 9XF', matchdayImage: weekendFixtures2026_10_31, result: 'L 6-1', scorers: 'O Keeble' },
   { date: '07/11/26', time: '14:00', competition: 'BSD4', opponent: 'Cutters Friday Reserves', venue: 'H', ground: 'BAWA Leisure, BS34 7RG', result: 'P-P' },
   { date: '14/11/26', time: '14:00', competition: 'BSD4', opponent: 'Cutters Friday Reserves', venue: 'H', ground: 'BAWA Leisure, BS34 7RG', matchdayImage: weekendFixtures2026_11_14, result: 'W 5-2', scorers: 'S Bulger 2, A Brown, H Bailey, K Henry' },
-  { date: '21/11/26', time: '14:00', competition: 'BSD4', opponent: 'Parsons Street Reserves', venue: 'A', ground: 'Ashton Vale, BS3 2TY', matchdayImage: weekendFixtures2026_11_21 },
+  { date: '21/11/26', time: '14:00', competition: 'BSD4', opponent: 'Parsons Street Reserves', venue: 'A', ground: 'Ashton Vale, BS3 2TY', matchdayImage: weekendFixtures2026_11_21, result: 'W 0-8' },
   { date: '28/11/26', time: '14:00', competition: 'BSD4', opponent: 'Stoke Gifford SGS United A', venue: 'A', ground: 'Stoke Gifford Cricket Club, BS34 8PE', matchdayImage: weekendFixtures2026_11_28, result: 'L 5-1' },
-  { date: '12/12/26', time: '14:00', competition: 'BSD4', opponent: 'Made For Ever Development', venue: 'A', ground: 'Soundwell Playing Fields, BS16 4RH', matchdayImage: weekendFixtures2026_12_12 },
+  { date: '12/12/26', time: '14:00', competition: 'BSD4', opponent: 'Made For Ever Development', venue: 'A', ground: 'Soundwell Playing Fields, BS16 4RH', matchdayImage: weekendFixtures2026_12_12, result: 'D 0-0' },
   { date: '19/12/26', time: '14:00', competition: 'BSD4', opponent: 'Hanham Abbotonians Reserves', venue: 'A', ground: 'Lees Hill' },
   { date: '02/01/27', time: '14:00', competition: 'BSD4', opponent: 'Parson Street Old Boys Reserves', venue: 'A', ground: 'Ashton Vale' },
   { date: '09/01/27', time: '14:00', competition: 'BSD4', opponent: 'Shaftesbury Crusade A', venue: 'H', ground: 'BAWA Leisure' },
@@ -580,30 +580,30 @@ export const bristolSuburbanFullTime = {
 }
 
 /** The fixtures date the current league tables were last refreshed for. Update with the tables. */
-export const tablesUpdatedAfter = '2026-12-05'
+export const tablesUpdatedAfter = '2026-12-12'
 
 export type TableRow = { pos: number; team: string; p: number; w: number; d: number; l: number; f: number; a: number; gd: number; pts: number }
 
 /**
  * 2026/27 league table — Marcliff Gloucestershire County Football League,
  * Division 1. Updated from FA Full-Time; the live/full version (with all results
- * and scorers) is linked from the table section. Snapshot after the 5 December 2026 fixtures.
+ * and scorers) is linked from the table section. Snapshot after the 12 December 2026 fixtures.
  */
 export const leagueTable: TableRow[] = [
-  { pos: 1, team: 'Longlevens Reserves', p: 14, w: 8, d: 2, l: 4, f: 36, a: 23, gd: 13, pts: 26 },
-  { pos: 2, team: 'University of Bristol', p: 12, w: 8, d: 1, l: 3, f: 27, a: 21, gd: 6, pts: 25 },
-  { pos: 3, team: 'Broadwell Amateurs', p: 11, w: 7, d: 3, l: 1, f: 32, a: 16, gd: 16, pts: 24 },
-  { pos: 4, team: 'Quedgeley Wanderers', p: 11, w: 6, d: 4, l: 1, f: 29, a: 8, gd: 21, pts: 22 },
-  { pos: 5, team: 'Bishops Cleeve Development', p: 12, w: 6, d: 3, l: 3, f: 28, a: 19, gd: 9, pts: 21 },
-  { pos: 6, team: 'Tewkesbury Town', p: 8, w: 6, d: 1, l: 1, f: 19, a: 7, gd: 12, pts: 19 },
-  { pos: 7, team: 'Henbury & Rockleaze', p: 11, w: 6, d: 1, l: 4, f: 20, a: 18, gd: 2, pts: 19 },
-  { pos: 8, team: 'Filton Athletic', p: 13, w: 3, d: 6, l: 4, f: 24, a: 22, gd: 2, pts: 15 },
-  { pos: 9, team: 'Ruardean Hill Rangers', p: 9, w: 4, d: 1, l: 4, f: 14, a: 21, gd: -7, pts: 13 },
-  { pos: 10, team: 'AFC Mangotsfield Rocks', p: 13, w: 3, d: 3, l: 7, f: 22, a: 29, gd: -7, pts: 12 },
-  { pos: 11, team: 'Stoke Gifford SGS United', p: 13, w: 3, d: 3, l: 7, f: 22, a: 31, gd: -9, pts: 12 },
-  { pos: 12, team: 'Frampton United', p: 11, w: 2, d: 4, l: 5, f: 16, a: 25, gd: -9, pts: 10 },
-  { pos: 13, team: 'Wick', p: 13, w: 2, d: 4, l: 7, f: 14, a: 26, gd: -12, pts: 10 },
-  { pos: 14, team: 'Chalford', p: 11, w: 1, d: 6, l: 4, f: 10, a: 19, gd: -9, pts: 9 },
+  { pos: 1, team: 'Longlevens Reserves', p: 16, w: 9, d: 2, l: 5, f: 40, a: 26, gd: 14, pts: 29 },
+  { pos: 2, team: 'University of Bristol', p: 14, w: 9, d: 1, l: 4, f: 31, a: 24, gd: 7, pts: 28 },
+  { pos: 3, team: 'Broadwell Amateurs', p: 12, w: 8, d: 3, l: 1, f: 34, a: 16, gd: 18, pts: 27 },
+  { pos: 4, team: 'Bishops Cleeve Development', p: 14, w: 8, d: 3, l: 3, f: 33, a: 22, gd: 11, pts: 27 },
+  { pos: 5, team: 'Quedgeley Wanderers', p: 11, w: 6, d: 4, l: 1, f: 29, a: 8, gd: 21, pts: 22 },
+  { pos: 6, team: 'Tewkesbury Town', p: 9, w: 7, d: 1, l: 1, f: 21, a: 8, gd: 13, pts: 22 },
+  { pos: 7, team: 'Henbury & Rockleaze', p: 12, w: 6, d: 1, l: 5, f: 20, a: 19, gd: 1, pts: 19 },
+  { pos: 8, team: 'Ruardean Hill Rangers', p: 11, w: 5, d: 2, l: 4, f: 16, a: 22, gd: -6, pts: 17 },
+  { pos: 9, team: 'Filton Athletic', p: 13, w: 3, d: 6, l: 4, f: 24, a: 22, gd: 2, pts: 15 },
+  { pos: 10, team: 'Wick', p: 14, w: 3, d: 4, l: 7, f: 15, a: 26, gd: -11, pts: 13 },
+  { pos: 11, team: 'AFC Mangotsfield Rocks', p: 15, w: 3, d: 3, l: 9, f: 25, a: 34, gd: -9, pts: 12 },
+  { pos: 12, team: 'Stoke Gifford SGS United', p: 14, w: 3, d: 3, l: 8, f: 22, a: 33, gd: -11, pts: 12 },
+  { pos: 13, team: 'Frampton United', p: 13, w: 2, d: 5, l: 6, f: 17, a: 27, gd: -10, pts: 11 },
+  { pos: 14, team: 'Chalford', p: 12, w: 1, d: 6, l: 5, f: 10, a: 22, gd: -12, pts: 9 },
   { pos: 15, team: 'Totterdown United', p: 12, w: 0, d: 2, l: 10, f: 12, a: 40, gd: -28, pts: 2 },
 ]
 
@@ -666,36 +666,35 @@ export const leagueTable2025_26: TableRow[] = [
 
 /** 2026/27 reserve league table — Bristol & Suburban Premier Division, from FA Full-Time. */
 export const reserveTable: TableRow[] = [
-  { pos: 1, team: 'Wessex Wanderers First', p: 9, w: 7, d: 1, l: 1, f: 37, a: 9, gd: 28, pts: 22 },
-  { pos: 2, team: 'Shaftesbury Crusade First', p: 9, w: 7, d: 1, l: 1, f: 23, a: 11, gd: 12, pts: 22 },
-  { pos: 3, team: 'Southmead First', p: 7, w: 5, d: 1, l: 1, f: 19, a: 7, gd: 12, pts: 16 },
-  { pos: 4, team: 'Avonmouth Reserves', p: 7, w: 5, d: 1, l: 1, f: 21, a: 13, gd: 8, pts: 16 },
-  { pos: 5, team: 'Almondsbury Reserves', p: 8, w: 4, d: 2, l: 2, f: 17, a: 15, gd: 2, pts: 14 },
-  { pos: 6, team: 'Warmley Rangers First', p: 7, w: 4, d: 0, l: 3, f: 17, a: 14, gd: 3, pts: 12 },
-  { pos: 7, team: 'Mendip Broadwalk Res', p: 7, w: 3, d: 2, l: 2, f: 16, a: 15, gd: 1, pts: 11 },
-  { pos: 8, team: 'AFC Bohemia First', p: 10, w: 3, d: 2, l: 5, f: 25, a: 28, gd: -3, pts: 11 },
-  { pos: 9, team: 'Jamaica Bell, The First', p: 9, w: 3, d: 1, l: 5, f: 12, a: 13, gd: -1, pts: 10 },
+  { pos: 1, team: 'Wessex Wanderers First', p: 10, w: 8, d: 1, l: 1, f: 41, a: 9, gd: 32, pts: 25 },
+  { pos: 2, team: 'Shaftesbury Crusade First', p: 10, w: 8, d: 1, l: 1, f: 26, a: 13, gd: 13, pts: 25 },
+  { pos: 3, team: 'Southmead First', p: 8, w: 6, d: 1, l: 1, f: 24, a: 9, gd: 15, pts: 19 },
+  { pos: 4, team: 'Avonmouth Reserves', p: 8, w: 5, d: 2, l: 1, f: 22, a: 14, gd: 8, pts: 17 },
+  { pos: 5, team: 'Warmley Rangers First', p: 8, w: 5, d: 0, l: 3, f: 18, a: 14, gd: 4, pts: 15 },
+  { pos: 6, team: 'Almondsbury Reserves', p: 9, w: 4, d: 3, l: 2, f: 18, a: 16, gd: 2, pts: 15 },
+  { pos: 7, team: 'AFC Bohemia First', p: 11, w: 3, d: 3, l: 5, f: 26, a: 29, gd: -3, pts: 12 },
+  { pos: 8, team: 'Mendip Broadwalk Res', p: 7, w: 3, d: 2, l: 2, f: 16, a: 15, gd: 1, pts: 11 },
+  { pos: 9, team: 'Jamaica Bell, The First', p: 10, w: 3, d: 2, l: 5, f: 13, a: 14, gd: -1, pts: 11 },
   { pos: 10, team: 'Old Cothamians First', p: 9, w: 2, d: 3, l: 4, f: 15, a: 22, gd: -7, pts: 9 },
-  { pos: 11, team: 'Cosmos UK Saturday First', p: 9, w: 2, d: 2, l: 5, f: 16, a: 28, gd: -12, pts: 8 },
-  { pos: 12, team: 'Phoenix NextGen First', p: 10, w: 2, d: 0, l: 8, f: 7, a: 26, gd: -19, pts: 6 },
-  { pos: 13, team: 'Henbury & Rockleaze Reserves', p: 8, w: 1, d: 2, l: 5, f: 6, a: 20, gd: -14, pts: 5 },
-  { pos: 14, team: 'Filton Athletic Reserves', p: 7, w: 0, d: 2, l: 5, f: 6, a: 16, gd: -10, pts: 2 },
+  { pos: 11, team: 'Cosmos UK Saturday First', p: 10, w: 2, d: 2, l: 6, f: 18, a: 31, gd: -13, pts: 8 },
+  { pos: 12, team: 'Phoenix NextGen First', p: 11, w: 2, d: 0, l: 9, f: 9, a: 31, gd: -22, pts: 6 },
+  { pos: 13, team: 'Henbury & Rockleaze Reserves', p: 9, w: 1, d: 2, l: 6, f: 6, a: 21, gd: -15, pts: 5 },
+  { pos: 14, team: 'Filton Athletic Reserves', p: 8, w: 0, d: 2, l: 6, f: 6, a: 20, gd: -14, pts: 2 },
 ]
 
 /** 2026/27 A's division table — Bristol & Suburban League, Division Four, from FA Full-Time. */
 export const asTeamTable: TableRow[] = [
-  { pos: 1, team: 'St Vallier First', p: 9, w: 8, d: 0, l: 1, f: 52, a: 14, gd: 38, pts: 24 },
-  { pos: 2, team: 'Stoke Gifford SGS United A', p: 9, w: 7, d: 1, l: 1, f: 43, a: 12, gd: 31, pts: 22 },
-  { pos: 3, team: 'Eighty One United 1st', p: 8, w: 7, d: 1, l: 0, f: 42, a: 12, gd: 30, pts: 22 },
+  { pos: 1, team: 'Stoke Gifford SGS United A', p: 10, w: 8, d: 1, l: 1, f: 50, a: 14, gd: 36, pts: 25 },
+  { pos: 2, team: 'Eighty One United 1st', p: 9, w: 8, d: 1, l: 0, f: 47, a: 14, gd: 33, pts: 25 },
+  { pos: 3, team: 'St Vallier First', p: 9, w: 8, d: 0, l: 1, f: 52, a: 14, gd: 38, pts: 24 },
   { pos: 4, team: 'Shaftesbury Crusade A', p: 8, w: 6, d: 2, l: 0, f: 37, a: 12, gd: 25, pts: 20 },
-  { pos: 5, team: 'Avonmouth A', p: 7, w: 4, d: 0, l: 3, f: 26, a: 24, gd: 2, pts: 12 },
-  { pos: 6, team: 'Filton Athletic A', p: 8, w: 3, d: 0, l: 5, f: 15, a: 25, gd: -10, pts: 9 },
-  { pos: 7, team: 'Made For Ever Development', p: 7, w: 2, d: 0, l: 5, f: 12, a: 25, gd: -13, pts: 6 },
-  { pos: 8, team: 'Parson Street Old Boys Reserves', p: 8, w: 2, d: 0, l: 6, f: 12, a: 32, gd: -20, pts: 6 },
-  { pos: 9, team: 'Severn Beach Wanderers Reserves', p: 7, w: 1, d: 2, l: 4, f: 3, a: 19, gd: -16, pts: 5 },
-  { pos: 10, team: 'Cutters Friday Reserves', p: 7, w: 1, d: 1, l: 5, f: 14, a: 36, gd: -22, pts: 4 },
-  { pos: 11, team: 'Hanham Abbotonians Reserves', p: 9, w: 1, d: 1, l: 7, f: 12, a: 46, gd: -34, pts: 4 },
-  { pos: 12, team: 'Imperial A', p: 7, w: 0, d: 2, l: 5, f: 7, a: 18, gd: -11, pts: 2 },
+  { pos: 5, team: 'Filton Athletic A', p: 10, w: 4, d: 1, l: 5, f: 23, a: 25, gd: -2, pts: 13 },
+  { pos: 6, team: 'Avonmouth A', p: 8, w: 4, d: 0, l: 4, f: 28, a: 31, gd: -3, pts: 12 },
+  { pos: 7, team: 'Made For Ever Development', p: 8, w: 2, d: 1, l: 5, f: 12, a: 25, gd: -13, pts: 7 },
+  { pos: 8, team: 'Hanham Abbotonians Reserves', p: 10, w: 2, d: 1, l: 7, f: 15, a: 48, gd: -33, pts: 7 },
+  { pos: 9, team: 'Severn Beach Wanderers Reserves', p: 8, w: 1, d: 2, l: 5, f: 5, a: 24, gd: -19, pts: 5 },
+  { pos: 10, team: 'Cutters Friday Reserves', p: 8, w: 1, d: 1, l: 6, f: 16, a: 39, gd: -23, pts: 4 },
+  { pos: 11, team: 'Imperial A', p: 7, w: 0, d: 2, l: 5, f: 7, a: 18, gd: -11, pts: 2 },
 ]
 
 /** Archived final 2024/25 reserve league table — Division Four. */

@@ -22,6 +22,48 @@ export type LeagueRound = {
 
 export const leagueResults2026_27: LeagueRound[] = [
   {
+    label: 'Saturday 12 December',
+    iso: '2026-12-12',
+    matches: [
+      {
+        home: 'Stoke Gifford SGS United',
+        away: 'Broadwell Amateurs',
+        homeScore: 0,
+        awayScore: 2,
+        awayScorers: 'J Creed 2 (1 pen)',
+      },
+      {
+        home: 'Frampton United',
+        away: 'Ruardean Hill Rangers',
+        homeScore: 1,
+        awayScore: 2,
+        homeScorers: 'M Marquez',
+        awayScorers: 'S Clark, O Mason',
+      },
+      {
+        home: 'University of Bristol',
+        away: 'Longlevens Reserves',
+        homeScore: 3,
+        awayScore: 1,
+        homeScorers: 'T Moore, S Ahmadi, R Tsang',
+        awayScorers: 'F Brown',
+      },
+    ],
+  },
+  {
+    label: 'Tuesday 8 December',
+    iso: '2026-12-08',
+    matches: [
+      {
+        home: 'Bishops Cleeve Development',
+        away: 'AFC Mangotsfield Rocks',
+        homeScore: 3,
+        awayScore: 2,
+        homeScorers: 'H Davis, OG, S Osinuga',
+      },
+    ],
+  },
+  {
     label: 'Saturday 5 December',
     iso: '2026-12-05',
     matches: [
@@ -32,6 +74,42 @@ export const leagueResults2026_27: LeagueRound[] = [
         awayScore: 2,
         homeScorers: 'J Belfitt, L Brain, D Brain',
         awayScorers: 'T Fry, T Merrett',
+      },
+      {
+        home: 'Longlevens Reserves',
+        away: 'Chalford',
+        homeScore: 3,
+        awayScore: 0,
+        homeScorers: 'J Barnett, A Knight 2',
+      },
+      {
+        home: 'Ruardean Hill Rangers',
+        away: 'Frampton United',
+        homeScore: 0,
+        awayScore: 0,
+      },
+      {
+        home: 'Tewkesbury Town',
+        away: 'AFC Mangotsfield Rocks',
+        homeScore: 2,
+        awayScore: 1,
+        homeScorers: 'N Hill, J Goodwin',
+        awayScorers: "B O'Brien",
+      },
+      {
+        home: 'University of Bristol',
+        away: 'Bishops Cleeve Development',
+        homeScore: 1,
+        awayScore: 2,
+        homeScorers: 'S Recordon',
+        awayScorers: 'H Davis 2',
+      },
+      {
+        home: 'Wick',
+        away: 'Henbury & Rockleaze',
+        homeScore: 1,
+        awayScore: 0,
+        homeScorers: 'E Clarke',
       },
     ],
   },

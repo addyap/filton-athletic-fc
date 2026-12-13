@@ -52,6 +52,15 @@ export type NewsItem = {
  */
 export const news: NewsItem[] = [
   {
+    slug: 'matchday-roundup-12-december',
+    title: 'Saturday round-up: A’s bring home a point and a clean sheet from Made For Ever',
+    date: '2026-12-12',
+    teams: ['first-team', 'reserves', 'as'],
+    excerpt:
+      'The A’s kept a clean sheet away at Made For Ever Development, drawing 0-0 to sit 5th in Division Four. The Reserves were beaten 4-0 at Elm Park by Premier Division leaders Wessex Wanderers. The First Team’s County Cup result away at Wick is still to come through on Full-Time. #FATS #UTF',
+    link: { href: '/#club-calendar', label: 'See the latest results and tables' },
+  },
+  {
     slug: 'matchday-roundup-5-december',
     title: 'Saturday round-up: Fry and Merrett on target but First Team edged 3-2 at Broadwell',
     date: '2026-12-05',
