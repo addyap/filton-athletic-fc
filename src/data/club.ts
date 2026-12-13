@@ -165,7 +165,7 @@ export const firstTeamFixtures: Fixture[] = [
   { date: '21/11/26', time: '14:00', competition: 'GCL', opponent: 'Chalford', venue: 'A', ground: 'Chalford Sports & Social, GL6 8LZ', matchdayImage: weekendFixtures2026_11_21, result: 'L 3-1', scorers: 'C Hillyer', attendance: 94, officials: 'Edward Roberts' },
   { date: '28/11/26', time: '14:00', competition: 'GCL', opponent: 'Quedgeley Wanderers', venue: 'H', matchdayImage: weekendFixtures2026_11_28, result: 'D 0-0', officials: 'Mark Loughlin' },
   { date: '05/12/26', time: '14:00', competition: 'GCL', opponent: 'Broadwell Amateurs', venue: 'A', ground: 'Broadwell, Coleford, GL16 7BE', matchdayImage: weekendFixtures2026_12_05, result: 'L 3-2', scorers: 'T Fry, T Merrett', attendance: 65 },
-  { date: '12/12/26', time: '14:00', competition: 'CC', opponent: 'Wick', venue: 'A', ground: 'Wick Playing Fields, BS30 5RJ', matchdayImage: weekendFixtures2026_12_12, officials: 'Bobby Tutton' },
+  { date: '12/12/26', time: '14:00', competition: 'CC', opponent: 'Wick', venue: 'A', ground: 'Wick Playing Fields, BS30 5RJ', matchdayImage: weekendFixtures2026_12_12, result: 'W 1-2', officials: 'Bobby Tutton' },
   { date: '19/12/26', time: '14:00', competition: 'GCL', opponent: 'AFC Mangotsfield Rocks', venue: 'H' },
   { date: '26/12/26', time: '14:00', competition: 'GCL', opponent: 'Bishops Cleeve Development', venue: 'H' },
   { date: '02/01/27', time: '14:00', competition: 'GCL', opponent: 'Tewkesbury Town', venue: 'A' },
