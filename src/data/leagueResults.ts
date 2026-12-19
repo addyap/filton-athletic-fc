@@ -22,6 +22,70 @@ export type LeagueRound = {
 
 export const leagueResults2026_27: LeagueRound[] = [
   {
+    label: 'Saturday 19 December',
+    iso: '2026-12-19',
+    matches: [
+      {
+        home: 'Filton Athletic',
+        away: 'AFC Mangotsfield Rocks',
+        homeScore: 1,
+        awayScore: 0,
+        homeScorers: 'D Quick',
+      },
+      {
+        home: 'Broadwell Amateurs',
+        away: 'Longlevens Reserves',
+        homeScore: 3,
+        awayScore: 0,
+        homeScorers: 'D Brain, J Belfitt, J Creed',
+      },
+      {
+        home: 'Chalford',
+        away: 'Wick',
+        homeScore: 3,
+        awayScore: 0,
+        homeScorers: 'A Maryon 2, J Lock',
+      },
+      {
+        home: 'Ruardean Hill Rangers',
+        away: 'Quedgeley Wanderers',
+        homeScore: 0,
+        awayScore: 2,
+        awayScorers: 'F Jenner, T De Quincey Adams',
+      },
+      {
+        home: 'Tewkesbury Town',
+        away: 'Bishops Cleeve Development',
+        homeScore: 2,
+        awayScore: 2,
+        homeScorers: 'J Spark, S Nicholls',
+        awayScorers: 'N Payne, S Osinuga',
+      },
+      {
+        home: 'Totterdown United',
+        away: 'Frampton United',
+        homeScore: 1,
+        awayScore: 1,
+        homeScorers: 'J Hemmings',
+        awayScorers: 'U Salehbhai',
+      },
+    ],
+  },
+  {
+    label: 'Tuesday 15 December',
+    iso: '2026-12-15',
+    matches: [
+      {
+        home: 'Longlevens Reserves',
+        away: 'Quedgeley Wanderers',
+        homeScore: 1,
+        awayScore: 1,
+        homeScorers: 'J Cornell',
+        awayScorers: 'D Venn',
+      },
+    ],
+  },
+  {
     label: 'Saturday 12 December',
     iso: '2026-12-12',
     matches: [

@@ -52,6 +52,15 @@ export type NewsItem = {
  */
 export const news: NewsItem[] = [
   {
+    slug: 'matchday-roundup-19-december',
+    title: 'Saturday round-up: Dylan Quick strike sinks Mangotsfield Rocks at Elm Park',
+    date: '2026-12-19',
+    teams: ['first-team', 'as'],
+    excerpt:
+      'Three points before Christmas for the First Team, who beat AFC Mangotsfield Rocks 1-0 at Elm Park thanks to a D Quick goal. We stay 8th in Division 1 but are now on 18 points. The A’s trip to Hanham Abbotonians Reserves was postponed. Division Four has also struck the A’s results against Parson Street Old Boys Reserves and Severn Beach Wanderers Reserves from the table, so we now sit 6th. #FATS #UTF',
+    link: { href: '/#club-calendar', label: 'See the latest results and tables' },
+  },
+  {
     slug: 'matchday-roundup-12-december',
     title: 'Saturday round-up: First Team win 2-1 at Wick to march on in the County Cup',
     date: '2026-12-12',

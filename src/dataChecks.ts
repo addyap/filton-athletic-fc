@@ -63,7 +63,7 @@ export function findDataProblems(): string[] {
 
   for (const { label, team, league, fixtures, table, tableName } of currentTeams) {
     const played = fixtures.filter((f) => f.result && PLAYED.test(f.result))
-    const leagueGames = played.filter((f) => f.competition === league)
+    const leagueGames = played.filter((f) => f.competition === league && !f.expunged)
 
     for (const f of played.filter(scoreProblem)) {
       problems.push(`${label}: "${f.result}" (${f.venue}) v ${f.opponent} on ${f.date} doesn't fit a home-team-first score.`)

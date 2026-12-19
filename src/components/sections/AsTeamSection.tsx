@@ -124,6 +124,7 @@ function AsTeamSection({ headingLevel }: { headingLevel?: 'h1' | 'h3' } = {}) {
                       <span className={`rounded px-2 py-0.5 text-xs font-semibold ${resultBadge(f.result)}`}>
                         {f.result ?? 'Upcoming'}
                       </span>
+                      {f.expunged && <span className="ml-1.5 text-xs text-slate-500">expunged</span>}
                     </td>
                     <td className="hidden px-3 py-1.5 text-slate-600 md:table-cell">{f.scorers ?? '-'}</td>
                     <td className="hidden px-3 py-1.5 text-slate-600 md:table-cell">{f.ground}</td>
