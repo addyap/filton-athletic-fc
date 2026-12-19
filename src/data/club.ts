@@ -13,6 +13,7 @@ import weekendFixtures2026_11_21 from '../assets/img/weekend-fixtures-2026-11-21
 import weekendFixtures2026_11_28 from '../assets/img/weekend-fixtures-2026-11-28.webp'
 import weekendFixtures2026_12_05 from '../assets/img/weekend-fixtures-2026-12-05.webp'
 import weekendFixtures2026_12_12 from '../assets/img/weekend-fixtures-2026-12-12.webp'
+import weekendFixtures2026_12_19 from '../assets/img/weekend-fixtures-2026-12-19.webp'
 import matchdayReservesAsHomeOpenerPhoto from '../assets/img/matchday-reserves-as-home-opener.jpg'
 import matchdayLionShaftesburyPhoto from '../assets/img/matchday-lion-shaftesbury.jpg'
 import matchStokeGifford1 from '../assets/img/match-stoke-gifford-1.webp'
@@ -166,7 +167,7 @@ export const firstTeamFixtures: Fixture[] = [
   { date: '28/11/26', time: '14:00', competition: 'GCL', opponent: 'Quedgeley Wanderers', venue: 'H', matchdayImage: weekendFixtures2026_11_28, result: 'D 0-0', officials: 'Mark Loughlin' },
   { date: '05/12/26', time: '14:00', competition: 'GCL', opponent: 'Broadwell Amateurs', venue: 'A', ground: 'Broadwell, Coleford, GL16 7BE', matchdayImage: weekendFixtures2026_12_05, result: 'L 3-2', scorers: 'T Fry, T Merrett', attendance: 65 },
   { date: '12/12/26', time: '14:00', competition: 'CC', opponent: 'Wick', venue: 'A', ground: 'Wick Playing Fields, BS30 5RJ', matchdayImage: weekendFixtures2026_12_12, result: 'W 1-2', officials: 'Bobby Tutton' },
-  { date: '19/12/26', time: '14:00', competition: 'GCL', opponent: 'AFC Mangotsfield Rocks', venue: 'H' },
+  { date: '19/12/26', time: '14:00', competition: 'GCL', opponent: 'AFC Mangotsfield Rocks', venue: 'H', matchdayImage: weekendFixtures2026_12_19 },
   { date: '26/12/26', time: '14:00', competition: 'GCL', opponent: 'Bishops Cleeve Development', venue: 'H' },
   { date: '02/01/27', time: '14:00', competition: 'GCL', opponent: 'Tewkesbury Town', venue: 'A' },
   { date: '09/01/27', time: '15:00', competition: 'GCL', opponent: 'Stoke Gifford SGS United', venue: 'A' },
@@ -500,7 +501,7 @@ export const aTeamFixtures: ReserveFixture[] = [
   { date: '21/11/26', time: '14:00', competition: 'BSD4', opponent: 'Parsons Street Reserves', venue: 'A', ground: 'Ashton Vale, BS3 2TY', matchdayImage: weekendFixtures2026_11_21, result: 'W 0-8' },
   { date: '28/11/26', time: '14:00', competition: 'BSD4', opponent: 'Stoke Gifford SGS United A', venue: 'A', ground: 'Stoke Gifford Cricket Club, BS34 8PE', matchdayImage: weekendFixtures2026_11_28, result: 'L 5-1' },
   { date: '12/12/26', time: '14:00', competition: 'BSD4', opponent: 'Made For Ever Development', venue: 'A', ground: 'Soundwell Playing Fields, BS16 4RH', matchdayImage: weekendFixtures2026_12_12, result: 'D 0-0' },
-  { date: '19/12/26', time: '14:00', competition: 'BSD4', opponent: 'Hanham Abbotonians Reserves', venue: 'A', ground: 'Lees Hill' },
+  { date: '19/12/26', time: '14:00', competition: 'BSD4', opponent: 'Hanham Abbotonians Reserves', venue: 'A', ground: 'Lees Hill, BS15 4TP', matchdayImage: weekendFixtures2026_12_19 },
   { date: '02/01/27', time: '14:00', competition: 'BSD4', opponent: 'Parson Street Old Boys Reserves', venue: 'A', ground: 'Ashton Vale' },
   { date: '09/01/27', time: '14:00', competition: 'BSD4', opponent: 'Shaftesbury Crusade A', venue: 'H', ground: 'BAWA Leisure' },
   { date: '16/01/27', time: '14:00', competition: 'BSD4', opponent: 'Severn Beach Wanderers Reserves', venue: 'A', ground: 'Severn Beach Village Hall and Playing Fields' },
