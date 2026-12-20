@@ -24,6 +24,7 @@ import Reveal from '../components/Reveal'
 import { BootMark, NewspaperMark, TrophyMark, RosetteMark } from '../components/SectionArt'
 import LatestResultsSection from '../components/LatestResultsSection'
 import ClubFixturesCalendar from '../components/ClubFixturesCalendar'
+import CrestIdent from '../components/CrestIdent'
 import { posts, formatPostDate } from '../data/posts'
 import { officials, sponsors } from '../data/club'
 
@@ -260,6 +261,8 @@ function Home() {
           <p className="mx-auto mt-2 max-w-3xl text-center text-slate-600">
             From our roots in the 1960s to three adult teams and a growing youth section today, Filton Athletic is built by its players, volunteers and supporters.
           </p>
+
+          <CrestIdent className="mx-auto mt-7 max-w-3xl" />
 
           <div className="mt-7 grid gap-4 sm:grid-cols-3">
             {historyTimeline.slice(-3).map((item) => (
