@@ -5,14 +5,14 @@ import './christmas.css'
  * Shared Christmas treatment — one window, used by the header, hero, section
  * headings, news banner, sponsor ticker and footer.
  *
- * Runs from 1 December 2026 to the end of Twelfth Night (5 January 2027), checked
- * against the viewer's own clock, so it takes itself down with no redeploy. The
+ * Ran from 1 December 2026 to the end of 31 December 2026 (ended early, on
+ * New Year's Day, instead of Twelfth Night), checked against the viewer's own clock, so it takes itself down with no redeploy. The
  * prerendered HTML never contains it. To bring it back, change these two dates.
  */
 
-// Local-time window: 1 Dec 2026 00:00 → 6 Jan 2027 00:00.
+// Local-time window: 1 Dec 2026 00:00 → 1 Jan 2027 00:00.
 const CHRISTMAS_START = new Date(2026, 11, 1).getTime()
-const CHRISTMAS_END = new Date(2027, 0, 6).getTime()
+const CHRISTMAS_END = new Date(2027, 0, 1).getTime()
 
 function isChristmas(): boolean {
   const now = Date.now()
