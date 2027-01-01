@@ -14,6 +14,7 @@ import weekendFixtures2026_11_28 from '../assets/img/weekend-fixtures-2026-11-28
 import weekendFixtures2026_12_05 from '../assets/img/weekend-fixtures-2026-12-05.webp'
 import weekendFixtures2026_12_12 from '../assets/img/weekend-fixtures-2026-12-12.webp'
 import weekendFixtures2026_12_19 from '../assets/img/weekend-fixtures-2026-12-19.webp'
+import weekendFixtures2027_01_02 from '../assets/img/weekend-fixtures-2027-01-02.webp'
 import matchdayReservesAsHomeOpenerPhoto from '../assets/img/matchday-reserves-as-home-opener.jpg'
 import matchdayLionShaftesburyPhoto from '../assets/img/matchday-lion-shaftesbury.jpg'
 import matchStokeGifford1 from '../assets/img/match-stoke-gifford-1.webp'
@@ -174,7 +175,7 @@ export const firstTeamFixtures: Fixture[] = [
   { date: '12/12/26', time: '14:00', competition: 'CC', opponent: 'Wick', venue: 'A', ground: 'Wick Playing Fields, BS30 5RJ', matchdayImage: weekendFixtures2026_12_12, result: 'W 1-2', officials: 'Bobby Tutton' },
   { date: '19/12/26', time: '14:00', competition: 'GCL', opponent: 'AFC Mangotsfield Rocks', venue: 'H', matchdayImage: weekendFixtures2026_12_19, result: 'W 1-0', scorers: 'D Quick', officials: 'Greg Wentland, Mandy Kerfoot, Andrew Parish' },
   { date: '26/12/26', time: '14:00', competition: 'GCL', opponent: 'Bishops Cleeve Development', venue: 'H' },
-  { date: '02/01/27', time: '14:00', competition: 'GCL', opponent: 'Tewkesbury Town', venue: 'A' },
+  { date: '02/01/27', time: '14:00', competition: 'GCL', opponent: 'Tewkesbury Town', venue: 'A', ground: 'Northway Playing Fields, GL20 8GL', matchdayImage: weekendFixtures2027_01_02 },
   { date: '09/01/27', time: '15:00', competition: 'GCL', opponent: 'Stoke Gifford SGS United', venue: 'A' },
   { date: '16/01/27', time: '14:00', competition: 'GCL', opponent: 'Longlevens AFC', venue: 'H' },
   { date: '23/01/27', time: '14:00', competition: 'GCL', opponent: 'Ruardean Hill Rangers', venue: 'A' },
@@ -341,7 +342,7 @@ export const reserveFixtures: ReserveFixture[] = [
   { date: '28/11/26', time: '14:00', competition: 'PREM', opponent: 'Mendip Broadwalk Res', venue: 'A', ground: 'Filwood Park Playing Fields, BS4 1UA', matchdayImage: weekendFixtures2026_11_28, result: 'P-P' },
   { date: '05/12/26', time: '14:00', competition: 'ABC', opponent: 'Warmley Rangers First', venue: 'H', ground: 'Elm Park, BS34 7PS', matchdayImage: weekendFixtures2026_12_05, result: 'P-P' },
   { date: '12/12/26', time: '14:00', competition: 'PREM', opponent: 'Wessex Wanderers First', venue: 'H', ground: 'Elm Park, BS34 7PS', matchdayImage: weekendFixtures2026_12_12, result: 'L 0-4' },
-  { date: '02/01/27', time: '14:00', competition: 'ABC', opponent: 'Warmley Rangers First', venue: 'H', ground: 'Elm Park, BS34 7PS' },
+  { date: '02/01/27', time: '14:00', competition: 'ABC', opponent: 'Warmley Rangers First', venue: 'H', ground: 'Elm Park, BS34 7PS', matchdayImage: weekendFixtures2027_01_02 },
   { date: '09/01/27', time: '12:45', competition: 'PREM', opponent: 'Cosmos UK Saturday First', venue: 'A', ground: 'Oaklands Park' },
   { date: '16/01/27', time: '14:00', competition: 'PREM', opponent: 'Almondsbury Reserves', venue: 'A', ground: 'Stoke Gifford Stadium' },
   { date: '23/01/27', time: '14:00', competition: 'PREM', opponent: 'Henbury & Rockleaze Reserves', venue: 'A', ground: 'Arnall Drive Playing Fields' },
