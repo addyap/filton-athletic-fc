@@ -52,6 +52,15 @@ export type NewsItem = {
  */
 export const news: NewsItem[] = [
   {
+    slug: 'happy-new-year-2027',
+    title: 'Happy New Year from everyone at Filton Athletic FC!',
+    date: '2027-01-01',
+    teams: ['club'],
+    excerpt:
+      'Happy New Year from everyone at Filton Athletic FC! Thank you to our players, coaches, volunteers, sponsors and supporters for all your backing in 2026. Here’s to a big 2027 on and off the pitch. We’re straight back into it on Saturday 2 January: the First Team travel to Tewkesbury Town and the Reserves host Warmley Rangers at Elm Park, both 2pm kick-offs. Come and support the lads! #FATS #UTF',
+    link: { href: '/#club-calendar', label: 'See the weekend fixtures' },
+  },
+  {
     slug: 'matchday-roundup-19-december',
     title: 'Saturday round-up: Dylan Quick strike sinks Mangotsfield Rocks at Elm Park',
     date: '2026-12-19',
